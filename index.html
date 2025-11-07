@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> catalogue</title>
+
+<style>
+  .link{
+  background-color: #9e4b08;
+   position: fixed;
+   z-index: 1000; 
+   top:80px;
+   left: 0px;
+text-align: left;
+
+width: 70px;
+height: 470px;
+
+padding: 10px;
+transition: opacity  0.5s  ease, transform 0.5s ease;
+overflow: hidden;
+
+
+}
+.link:hover{
+    width: 200px;
+
+}
+.link ul{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.link li{
+    margin-bottom: 20px;
+}
+.link a{
+    display:flex;
+    align-items: center;
+    color: rgb(253, 246, 221);
+    text-decoration: none;
+    margin-bottom: 20px;
+    transition: background 0.3s, transform 0.3s;
+    padding: 8px;
+    border-radius: 8px;
+}
+.link a:hover{
+    background: rgb(56, 44, 2);
+    transform: translateX(5px);
+}
+.link span{
+    opacity: 0;
+    
+    transform: translateX(5px);
+}
+.link:hover span{
+opacity: 1;
+transition: opacity 0.4s ease;
+}
+
+      .header {
+      position: fixed;        /* باش تبقى ثابتة */
+      top: 0;               
+        /* في أعلى الصفحة */
+      left: 0;
+      width: 100%;            /* العرض كامل */
+      height: 80px;           /* الارتفاع */
+      background-color: #9e4b08; /* لون خلفية */
+      color: white;            /* لون النص */
+      display: flex;           /* باش نحسن تنسيق النص */
+      align-items: center;     /* توسيط عمودي */
+      justify-content: center; /* توسيط أفقي */
+      font-size: 50px;
+      font-weight: bold;
+      z-index: 1000;           /* باش تبقى فوق باقي العناصر */
+    }
+    .content {
+      margin-top: 60px; /* مسافة تحت الـ header */
+     padding-top: 20PX;
+        width: 100%;
+        margin-left: 40PX;
+    }
+
+.section{
+  margin-bottom:50px;
+  margin-left: 200PX;
+
+}
+
+ h1{
+  font-size:30px;
+  width:900px;
+height:50px;
+text-align: center;
+}
+
+.books-row{
+  display:flex;
+  gap:20px;
+ 
+}
+
+.books-row img{
+  width:180px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.books-row img:hover{
+  transform:scale(1.06);
+  box-shadow:0 10px 20px rgba(0,0,0,0.55);
+}
+BODY{
+  background-color: rgb(230, 179, 103,0.281);
+}
+</style>
+</head>
+<body>
+ 
+    <div class="link">☰ MENU
+       <ul> 
+ <li><a href="http://www.google.com"><span>HOME</span></a></li>
+ <li><a href="http://www.google.coM"><span>CATALOGUE</span></a></li>
+ <li><a href="http://www.google.com"><span>LIBRARY</span></a></li>
+ <li><a href="http://www.google.com"><span>CONTACT</span></a></li>
+ <li><a href="http://www.google.com"><span>ABOUT US</span></a></li>
+       </ul>
+    </div>
+ 
+
+    <div class="header">
+       Nos Catégories
+    </div>
+    <div class="content">
+<div class="section">
+   <h1>DEVELOPPEMANT PERSONNEL / MOTIVETION :</h1>
+  <div class="books-row">
+    <a href="livre3.html">
+  <img src="work.jpg">
+    </a>
+    <img src="jouis.jpg">
+    <img src="book.jpg">
+    <img src="personnel.jpg">
+    <img src="positive.jpg">
+  </div>
+</div>
+
+ <div class="section">
+   <h1>FICTION / ROMANS :</h1>
+  <div class="books-row">
+  <img src="relieuse.jpg">
+    <img src="jennifer.jpg">
+    <img src="mrs.jpg">
+    <img src="jessica.jpg">
+    <img src="helen.jpg">
+  </div>
+</div>
+ 
+ <div class="section">
+   <h1>ARABE ROMANS :</h1>
+  <div class="books-row">
+  <img src="pho1.jpg">
+    <img src="pho2.jpg">
+    <img src="pho3.jpg">
+    <img src="pho4.jpg">
+    <img src="pho5.jpg">
+  </div>
+
+</div>
+ <div class="section">
+   <h1>ROMANS INTERNATIONAUX :</h1>
+  <div class="books-row">
+    <a href="livre1.html">
+  <img src="petit.jpg">
+  </a>
+    <img src="miserables.jpg">
+    <img src="harry.jpg">
+    <img src="alchimiste.jpg">
+    <a href="livre2.html">
+    <img src="great.jpg"></a>
+  </div>
+</div>
+ <div class="section">
+   <h1> SCIENCE :</h1>
+  <div class="books-row">
+  <img src="histoire.jpg">
+    <img src="univers.jpg">
+    <img src="culture.jpg">
+    <img src="neurocomix.jpg">
+    <img src="dieu.jpg">
+  </div>
+</div>
+</div>
+</body>
+</html>
